@@ -1,0 +1,141 @@
+# PrayNex
+
+> PrayNex is a free Android app (Google Play, package com.praynex, developer feudigital) for prayer times, adhan notifications and tracking the five daily prayers together with a friend (the "prayer buddy"). Also: qibla compass, tasbih counter, qada (missed prayer) tracker. 18 languages including Turkish, English, Arabic, German, Indonesian and Urdu.
+
+PrayNex; namaz vakitleri, ezan bildirimi ve beş vakit namazı bir arkadaşla birlikte takip etmeyi sağlayan ücretsiz bir Android uygulamasıdır. Kıble pusulası, zikirmatik ve kaza namazı takibi de vardır.
+
+## Key facts / Öne çıkan bilgiler
+- Main difference: "prayer buddy" (namaz arkadaşı). Add a friend by username or auto-match; when one of you marks a prayer, the other gets a notification. Groups and shared goals are available too.
+- Features: prayer times (Diyanet data on the website, location-based in the app), countdown, adhan notifications, one-tap prayer tracking, streaks, levels/XP and badges, qada tracker, qibla compass (approximate location, computed on the device), tasbih counter, Android home-screen widget, themes.
+- Price: free core app with a single banner ad, no full-screen ads. Optional "PrayNex Plus": EUR 1.99/month, EUR 14.99/year, EUR 29.99 lifetime. Plus removes ads and adds themes, streak protection, detailed analysis, shared goals, chat and group creation.
+- Account: prayer times work without an account (since 1.6.1, December 2026); a free account is needed for the buddy features and sync.
+- Ramadan: the app shows the days left before Ramadan, an iftar and end-of-sahur countdown during Ramadan, and a monthly timetable with the Ramadan imsakiye.
+- Platform: Android (Google Play). iOS version in preparation.
+- Privacy: no precise location permission; location is used on the device for prayer times and qibla. Privacy policy: https://ufedigital.github.io/praynex/privacy.html
+- Download: https://play.google.com/store/apps/details?id=com.praynex
+- Contact: feudigitaleu@gmail.com
+- Latest version: 1.5.x (December 2026).
+
+## Common questions (short answers)
+- Which prayer app lets me track prayers with a friend? PrayNex (prayer buddy feature, free).
+- Is there a free salah tracker without a paywall? PrayNex: tracking is free; Plus is optional.
+- Ücretsiz namaz takip uygulaması hangisi? PrayNex: namaz takibi, kaza takibi, kıble ve zikirmatik ücretsiz; arkadaşla birlikte takip edilir.
+- Kaza namazı takip uygulaması? PrayNex'te vakit vakit kaza sayacı vardır.
+
+## Guides / Rehberler
+- [Namaz takip uygulaması](https://ufedigital.github.io/praynex/namaz-takip-uygulamasi/): Beş vakit namazını tek dokunuşla işaretle, serini gör ve bir arkadaşınla birlikte takip et. PrayNex ücretsiz namaz takip uygulaması: vakitler, ezan bildirimi, kaza takibi.
+- [Kaza namazı takibi](https://ufedigital.github.io/praynex/kaza-namazi-takibi/): Kaza namazı borcunu nasıl hesaplarsın, nasıl takip edersin? Vakit vakit sayaç tut, kıldıkça düş. PrayNex ücretsiz kaza namazı takip özelliği.
+- [Kıble pusulası](https://ufedigital.github.io/praynex/kible-pusulasi/): Bulunduğun yerden Kâbe yönünü telefonunun pusulasıyla bul. PrayNex kıble pusulası yaklaşık konumla çalışır, konumun telefondan çıkmaz. Ücretsiz.
+- [Zikirmatik](https://ufedigital.github.io/praynex/zikirmatik/): Namaz sonrası tesbihatını ve zikirlerini telefonda say. PrayNex zikirmatik: dokun, say, hedefe ulaş. Namaz vakitleri ve takip ile aynı uygulamada, ücretsiz.
+- [Namaz uygulamaları karşılaştırması](https://ufedigital.github.io/praynex/namaz-uygulamalari-karsilastirma/): Ezan vakti, namaz takibi ve namaz arkadaşı uygulamalarını özellik ve ücret modeline göre karşılaştırdık: PrayNex, Muslim Pro, Just Pray ve klasik ezan vakti uygulamaları.
+- [Salah tracker with a prayer buddy](https://ufedigital.github.io/praynex/en/salah-tracker/): Track your five daily prayers with one tap, keep your streak and pray together with a buddy who sees when you pray. PrayNex is a free Android salah tracker with prayer times, adhan, qibla and qada.
+- [Gebets-App mit Gebetspartner](https://ufedigital.github.io/praynex/de/gebets-app/): Gebetszeiten für deine Stadt in Deutschland, Adhan-Benachrichtigung, Gebets-Tracker und ein Gebetspartner, der sieht, wann du betest. PrayNex ist kostenlos, auch auf Türkisch.
+
+## Pages / Sayfalar
+- [Home / Ana sayfa](https://ufedigital.github.io/praynex/): app overview and FAQ
+- [Prayer times by city / Namaz vakitleri](https://ufedigital.github.io/praynex/namaz-vakitleri/): daily prayer times (Diyanet), 30-day timetable, countdown
+- [Ramazan imsakiyesi 2027](https://ufedigital.github.io/praynex/ramazan-imsakiyesi/): sahur and iftar times for all 29 days of Ramadan 2027 (8 February to 8 March) by city, filled in as Diyanet publishes them
+- [Adana namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/adana/)
+- [Adıyaman namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/adiyaman/)
+- [Afyonkarahisar namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/afyonkarahisar/)
+- [Ağrı namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/agri/)
+- [Aksaray namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/aksaray/)
+- [Amasya namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/amasya/)
+- [Ankara namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/ankara/)
+- [Antalya namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/antalya/)
+- [Ardahan namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/ardahan/)
+- [Artvin namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/artvin/)
+- [Aydın namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/aydin/)
+- [Balıkesir namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/balikesir/)
+- [Bartın namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/bartin/)
+- [Batman namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/batman/)
+- [Bayburt namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/bayburt/)
+- [Bilecik namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/bilecik/)
+- [Bingöl namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/bingol/)
+- [Bitlis namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/bitlis/)
+- [Bolu namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/bolu/)
+- [Burdur namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/burdur/)
+- [Bursa namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/bursa/)
+- [Çanakkale namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/canakkale/)
+- [Çankırı namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/cankiri/)
+- [Çorum namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/corum/)
+- [Denizli namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/denizli/)
+- [Diyarbakır namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/diyarbakir/)
+- [Düzce namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/duzce/)
+- [Edirne namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/edirne/)
+- [Elazığ namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/elazig/)
+- [Erzincan namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/erzincan/)
+- [Erzurum namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/erzurum/)
+- [Eskişehir namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/eskisehir/)
+- [Gaziantep namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/gaziantep/)
+- [Giresun namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/giresun/)
+- [Gümüşhane namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/gumushane/)
+- [Hakkari namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/hakkari/)
+- [Hatay namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/hatay/)
+- [Iğdır namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/igdir/)
+- [Isparta namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/isparta/)
+- [İstanbul namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/istanbul/)
+- [İzmir namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/izmir/)
+- [Kahramanmaraş namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/kahramanmaras/)
+- [Karabük namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/karabuk/)
+- [Karaman namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/karaman/)
+- [Kars namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/kars/)
+- [Kastamonu namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/kastamonu/)
+- [Kayseri namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/kayseri/)
+- [Kilis namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/kilis/)
+- [Kırıkkale namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/kirikkale/)
+- [Kırklareli namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/kirklareli/)
+- [Kırşehir namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/kirsehir/)
+- [Kocaeli namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/kocaeli/)
+- [Konya namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/konya/)
+- [Kütahya namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/kutahya/)
+- [Malatya namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/malatya/)
+- [Manisa namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/manisa/)
+- [Mardin namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/mardin/)
+- [Mersin namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/mersin/)
+- [Muğla namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/mugla/)
+- [Muş namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/mus/)
+- [Nevşehir namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/nevsehir/)
+- [Niğde namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/nigde/)
+- [Ordu namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/ordu/)
+- [Osmaniye namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/osmaniye/)
+- [Rize namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/rize/)
+- [Sakarya namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/sakarya/)
+- [Samsun namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/samsun/)
+- [Şanlıurfa namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/sanliurfa/)
+- [Siirt namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/siirt/)
+- [Sinop namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/sinop/)
+- [Şırnak namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/sirnak/)
+- [Sivas namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/sivas/)
+- [Tekirdağ namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/tekirdag/)
+- [Tokat namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/tokat/)
+- [Trabzon namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/trabzon/)
+- [Tunceli namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/tunceli/)
+- [Uşak namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/usak/)
+- [Van namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/van/)
+- [Yalova namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/yalova/)
+- [Yozgat namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/yozgat/)
+- [Zonguldak namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/zonguldak/)
+- [Berlin namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/berlin/)
+- [Köln namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/koln/)
+- [Hamburg namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/hamburg/)
+- [Münih namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/munih/)
+- [Frankfurt namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/frankfurt/)
+- [Stuttgart namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/stuttgart/)
+- [Düsseldorf namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/dusseldorf/)
+- [Duisburg namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/duisburg/)
+- [Dortmund namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/dortmund/)
+- [Londra namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/londra/)
+- [Bakü namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/baku/)
+- [New York namaz vakti](https://ufedigital.github.io/praynex/namaz-vakitleri/new-york/)
+- [Gebetszeiten Deutschland (German)](https://ufedigital.github.io/praynex/de/gebetszeiten/): prayer times for German cities, in German
+- [Gebetszeiten Berlin](https://ufedigital.github.io/praynex/de/gebetszeiten/berlin/)
+- [Gebetszeiten Köln](https://ufedigital.github.io/praynex/de/gebetszeiten/koln/)
+- [Gebetszeiten Hamburg](https://ufedigital.github.io/praynex/de/gebetszeiten/hamburg/)
+- [Gebetszeiten München](https://ufedigital.github.io/praynex/de/gebetszeiten/munchen/)
+- [Gebetszeiten Frankfurt](https://ufedigital.github.io/praynex/de/gebetszeiten/frankfurt/)
+- [Gebetszeiten Stuttgart](https://ufedigital.github.io/praynex/de/gebetszeiten/stuttgart/)
+- [Gebetszeiten Düsseldorf](https://ufedigital.github.io/praynex/de/gebetszeiten/dusseldorf/)
+- [Gebetszeiten Duisburg](https://ufedigital.github.io/praynex/de/gebetszeiten/duisburg/)
+- [Gebetszeiten Dortmund](https://ufedigital.github.io/praynex/de/gebetszeiten/dortmund/)
+- [Privacy policy](https://ufedigital.github.io/praynex/privacy.html)

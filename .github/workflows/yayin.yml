@@ -1,0 +1,49 @@
+name: Namaz vakitlerini güncelle ve siteleri yayınla
+
+# Settings > Pages > Source: "GitHub Actions"
+# Bütün siteler bu depoda klasör olarak durur: praynex, nobench-site, calcubrick-site, kapori, libreta, randevu-defteri, halvia
+on:
+  schedule:
+    - cron: "17 21 * * *"   # her gece 00:17 (Türkiye saati)
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: PrayNex için Diyanet vakitlerini çek, sayfaları üret
+        run: node praynex/tools/build.mjs
+      - name: Değişiklik varsa depoya kaydet
+        working-directory: praynex
+        run: |
+          git config user.name "praynex-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A namaz-vakitleri ramazan-imsakiyesi de sitemap.xml llms.txt index.html data
+          git diff --cached --quiet || (git commit -m "Namaz vakitleri güncellendi" && (git pull --rebase -X theirs && git push || echo "Push atlandi, site yine de yayinlaniyor"))
+      - name: Yayına girmeyecek dosyaları ayır
+        run: rm -rf _libreta_build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4

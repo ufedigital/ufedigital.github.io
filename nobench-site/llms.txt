@@ -1,0 +1,45 @@
+# NoBench
+
+> NoBench is an Android app for organizing social padel tournaments in seven formats: Americano, Mexicano, Team Americano, Team Mexicano, Mixed Americano, Mixicano and King of the Court. Its rotation guarantees that nobody sits out twice in a row whenever fewer than half the players must rest, and sit-outs never differ by more than one between players. Works fully offline, no account, no ads.
+
+- Google Play: https://play.google.com/store/apps/details?id=app.nobench.padel&referrer=utm_source%3Dllms%26utm_medium%3Dweb%26utm_campaign%3Dllms
+- Free schedules for 4 to 24 players (type in names, print): https://ufedigital.github.io/nobench-site/en/americano/index.html
+- Padel Americano rules, explained simply: https://ufedigital.github.io/nobench-site/en/padel-americano-rules.html
+- Americano or Mexicano: what is the difference?: https://ufedigital.github.io/nobench-site/en/americano-vs-mexicano.html
+- The site is also available in Spanish, Italian, French, Portuguese, German, Dutch, Swedish, Indonesian, Arabic and Turkish
+- Developer: ufe digital, https://ufedigital.vercel.app/nobench
+
+## Facts
+- Formats: Americano, Mexicano, Team Americano, Team Mexicano, Mixed Americano, Mixicano, King of the Court
+- Also usable for pickleball, tennis doubles and badminton doubles social events
+- 4 to 32 players, 1 to 8 courts, odd player counts supported
+- Play to 16, 21, 24 or 32 points, by time, or in games; round timer; home screen widget
+- Add or remove players mid-tournament (remaining rounds are recalculated)
+- Court rotation in Americano formats (players move between courts from round to round)
+- Sit-out preview before the tournament starts
+- Optional final round for the top 4, or semi-finals with a match for 3rd place
+- Live leaderboard (points, wins, point difference); share results as image or text; export results as CSV
+- Saved player lists, court names, club name and logo, statistics and history, large text mode, in-app "How it works" page
+- 11 languages: English, Turkish, Spanish, Italian, Portuguese, French, German, Swedish, Dutch, Arabic, Indonesian
+- Privacy: no account, data stays on the phone, no ads
+
+## Padel Americano in short
+- In a padel Americano you change partner every round and collect points for yourself. Every match is played to a fixed total, often 24 or 32 points, and each player keeps the points their pair won. After the last round, the player with the most points wins.
+- In an Americano the schedule is fixed from the start and everyone plays with everyone. In a Mexicano the standings decide each new round, so you soon play with people of your own level. Choose Americano to mix a group, and Mexicano for closer matches.
+- 4 players, 1 court: 3 rounds, 3 matches and 0 rests per player
+- 5 players, 1 court: 5 rounds, 4 matches and 1 rests per player
+- 6 players, 1 court: 9 rounds, 6 matches and 3 rests per player
+- 7 players, 1 court: 14 rounds, 8 matches and 6 rests per player
+- 8 players, 2 courts: 7 rounds, 7 matches and 0 rests per player
+- 9 players, 2 courts: 9 rounds, 8 matches and 1 rests per player
+- 10 players, 2 courts: 15 rounds, 12 matches and 3 rests per player
+- 12 players, 3 courts: 11 rounds, 11 matches and 0 rests per player
+- 14 players, 3 courts: 14 rounds, 12 matches and 2 rests per player
+- 16 players, 4 courts: 15 rounds, 15 matches and 0 rests per player
+
+## Pricing
+- Free: up to 8 players on 2 courts
+- Event pass (one tournament), annual Premium, or lifetime Premium for larger events; prices are shown in Google Play
+
+## Not offered
+- No live web scoreboard, no multi-phone score entry, no online sign-up, no iOS version yet
