@@ -3,6 +3,7 @@
 > NoBench is an Android app for organizing social padel tournaments in eight formats: Americano, Mexicano, Team Americano, Team Mexicano, Mixed Americano, Mixicano, King of the Court and Beat the Box. Its rotation guarantees that nobody sits out twice in a row whenever fewer than half the players must rest, and sit-outs never differ by more than one between players. Works fully offline, no account, no ads.
 
 - Google Play: https://play.google.com/store/apps/details?id=app.nobench.padel&referrer=utm_source%3Dllms%26utm_medium%3Dweb%26utm_campaign%3Dllms
+- Free Americano generator (own names, 4 to 32 players, 1 to 8 courts, print or share): https://ufedigital.github.io/nobench-site/en/padel-americano-generator.html
 - Free schedules for 4 to 24 players (type in names, print): https://ufedigital.github.io/nobench-site/en/americano/index.html
 - Padel Americano rules, explained simply: https://ufedigital.github.io/nobench-site/en/padel-americano-rules.html
 - Americano or Mexicano: what is the difference?: https://ufedigital.github.io/nobench-site/en/americano-vs-mexicano.html
