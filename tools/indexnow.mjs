@@ -26,9 +26,15 @@ for (const f of dosyalar) {
 const urlList = [...urls].slice(0, 10000);
 console.log(`${urlList.length} sayfa bildirilecek.\n${urlList.slice(0, 20).join('\n')}`);
 if (!urlList.length || process.argv.includes('--dry')) process.exit(0);
-const r = await fetch('https://api.indexnow.org/indexnow', {
-  method: 'POST', headers: { 'Content-Type': 'application/json; charset=utf-8' },
-  body: JSON.stringify({ host: HOST, key: KEY, keyLocation: `https://${HOST}/${KEY}.txt`, urlList }),
-});
-console.log(`IndexNow yanıtı: ${r.status}`); // 200 ve 202 başarılı
-if (!r.ok) process.exit(1);
+const govde = JSON.stringify({ host: HOST, key: KEY, keyLocation: `https://${HOST}/${KEY}.txt`, urlList });
+// Anahtar dosyası ilk istekte henüz doğrulanmamış olabilir (403): bekleyip yeniden dene.
+for (let i = 1; i <= 4; i++) {
+  const r = await fetch('https://api.indexnow.org/indexnow', {
+    method: 'POST', headers: { 'Content-Type': 'application/json; charset=utf-8' }, body: govde,
+  });
+  console.log(`IndexNow yanıtı: ${r.status} ${(await r.text()).slice(0, 300)}`); // 200 ve 202 başarılı
+  if (r.ok) process.exit(0);
+  if (r.status !== 403 && r.status < 500 || i === 4) break;
+  await new Promise((f) => setTimeout(f, 45000));
+}
+process.exit(1);

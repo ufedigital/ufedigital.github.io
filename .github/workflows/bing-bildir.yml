@@ -1,0 +1,24 @@
+name: Sayfaları Bing'e yeniden bildir (elle)
+
+# Yayındaki otomatik bildirim başarısız olursa kullanılır; siteyi yeniden yayınlamaz.
+on:
+  workflow_dispatch:
+    inputs:
+      once:
+        description: Bu commit'ten beri değişen sayfalar bildirilir
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  bildir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - env:
+          ONCE: ${{ inputs.once }}
+        run: node tools/indexnow.mjs "$ONCE"
