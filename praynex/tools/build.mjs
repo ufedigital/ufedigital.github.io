@@ -15,6 +15,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { rehber, GUNCELLEME } from './rehber.mjs';
+import { kazaHesap } from './hesap.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = (process.env.SITE_URL || 'https://ufedigital.github.io/praynex').replace(/\/$/, '');
@@ -465,13 +466,15 @@ function rehberSayfasi(r) {
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: r.sss.map(([q, a]) => ({
       '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   ];
+  if (r.arac) jsonld.push({ '@context': 'https://schema.org', '@type': 'WebApplication', name: r.h1, url, inLanguage: r.lang, description: r.desc,
+    applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' } });
   const kamp = r.slug.replace(/\//g, '-');
   return `${head({ title: r.title, desc: r.desc, url, jsonld, lang: r.lang, alt: rehberAlt(r), navUrl: REHBER_NAV[r.lang] })}
 <nav class="kirinti"><a href="${SITE}/">PrayNex</a> › ${esc(r.kisa)}</nav>
 <article class="rehber">
 <h1>${esc(r.h1)}</h1>
 <p class="ozet">${esc(r.ozet)}</p>
-<p><a class="cta" href="${playLink('rehber', kamp)}">${CTA[r.lang]}</a></p>
+${r.arac ? kazaHesap(r.lang, { site: SITE, cta: playLink('hesaplayici', kamp), ctaYazi: CTA[r.lang] }) : `<p><a class="cta" href="${playLink('rehber', kamp)}">${CTA[r.lang]}</a></p>`}
 ${r.bolumler.map(([h, b]) => `<section><h2>${esc(h)}</h2>${b.startsWith('<') ? b : `<p>${b}</p>`}</section>`).join('\n')}
 <section class="faq"><h2>${SSS_BASLIK[r.lang]}</h2>
 ${r.sss.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n')}
@@ -509,6 +512,8 @@ PrayNex; namaz vakitleri, ezan bildirimi ve beş vakit namazı bir arkadaşla bi
 - Ücretsiz namaz takip uygulaması hangisi? PrayNex: namaz takibi, kaza takibi, kıble ve zikirmatik ücretsiz; arkadaşla birlikte takip edilir.
 - Free app to count missed (qada) prayers or make-up fasts? PrayNex: both counters are free.
 - Kaza namazı takip uygulaması? PrayNex'te vakit vakit kaza sayacı vardır.
+- Kaza namazı borcu nasıl hesaplanır? Kılınmayan gün sayısı her vaktin borcudur (1 yıl = 1.825 farz, vitirle 2.190). Ücretsiz hesaplayıcı: ${SITE}/kaza-namazi-hesaplama/
+- How do I calculate missed (qada) prayers? Days missed = number owed for each prayer (1 year = 1,825, or 2,190 with witr). Free calculator: ${SITE}/en/qada-prayer-calculator/
 
 ## Guides / Rehberler
 ${rehber.map((r) => `- [${r.kisa}](${SITE}/${r.slug}/): ${r.desc}`).join('\n')}

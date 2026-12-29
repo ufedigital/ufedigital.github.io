@@ -24,6 +24,8 @@ PrayNex; namaz vakitleri, ezan bildirimi ve beş vakit namazı bir arkadaşla bi
 - Ücretsiz namaz takip uygulaması hangisi? PrayNex: namaz takibi, kaza takibi, kıble ve zikirmatik ücretsiz; arkadaşla birlikte takip edilir.
 - Free app to count missed (qada) prayers or make-up fasts? PrayNex: both counters are free.
 - Kaza namazı takip uygulaması? PrayNex'te vakit vakit kaza sayacı vardır.
+- Kaza namazı borcu nasıl hesaplanır? Kılınmayan gün sayısı her vaktin borcudur (1 yıl = 1.825 farz, vitirle 2.190). Ücretsiz hesaplayıcı: https://ufedigital.github.io/praynex/kaza-namazi-hesaplama/
+- How do I calculate missed (qada) prayers? Days missed = number owed for each prayer (1 year = 1,825, or 2,190 with witr). Free calculator: https://ufedigital.github.io/praynex/en/qada-prayer-calculator/
 
 ## Guides / Rehberler
 - [Namaz takip uygulaması](https://ufedigital.github.io/praynex/namaz-takip-uygulamasi/): Beş vakit namazını tek dokunuşla işaretle, serini gör ve bir arkadaşınla birlikte takip et. PrayNex ücretsiz namaz takip uygulaması: vakitler, ezan bildirimi, kaza takibi.
@@ -39,6 +41,9 @@ PrayNex; namaz vakitleri, ezan bildirimi ve beş vakit namazı bir arkadaşla bi
 - [Oruç takibi](https://ufedigital.github.io/praynex/oruc-takibi/): Ramazan 2027'de tuttuğun oruçları, kaza oruçlarını, teravihleri ve hatmini takip et. Önemli tarihler, basit bir hatim planı ve ücretsiz PrayNex oruç takibi.
 - [Gebets-Apps im Vergleich](https://ufedigital.github.io/praynex/de/gebets-apps-vergleich/): Sechs Gebets-Tracker im Vergleich: Freunde, Qada, Fasten, Werbung, Preis. FivePrayer, Just Pray, Everyday Muslim, Pillars, Niyyah und PrayNex.
 - [Fasten-Tracker für Ramadan](https://ufedigital.github.io/praynex/de/fasten-tracker/): Fasttage, nachzuholende Tage, Tarawih und Khatm im Ramadan 2027 festhalten: Termine, ein einfacher Khatm-Plan und das kostenlose Fastentagebuch von PrayNex.
+- [Kaza namazı hesaplama](https://ufedigital.github.io/praynex/kaza-namazi-hesaplama/): Kaza namazı borcunu ücretsiz hesapla: süreyi ya da yaşını yaz, sabahtan vitire kaç kaza namazın olduğunu ve günde kaç kazayla ne zaman bitireceğini gör.
+- [Qada prayer calculator](https://ufedigital.github.io/praynex/en/qada-prayer-calculator/): Free qada calculator: enter the years you missed or your age and see how many Fajr, Dhuhr, Asr, Maghrib, Isha and witr to make up, and how long it will take.
+- [Qada-Rechner](https://ufedigital.github.io/praynex/de/qada-gebete-rechner/): Kostenloser Qada-Rechner: Zeitraum oder Alter eingeben und sehen, wie viele Gebete du nachholen musst, von Fadschr bis Witr, und wie lange es dauert.
 
 ## Pages / Sayfalar
 - [Home / Ana sayfa](https://ufedigital.github.io/praynex/): app overview and FAQ

@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import '../kaza-hesap.js';
+const { hesapla, plan } = globalThis.KazaHesap;
+const hepsi = { fajr: 1, dhuhr: 1, asr: 1, maghrib: 1, isha: 1 };
+const h = (x) => hesapla({ mod: 'sure', yil: 0, ay: 0, oran: hepsi, ...x });
+assert.equal(h({ yil: 1 }).toplam, 1825);
+assert.equal(h({ yil: 1, vitir: true }).toplam, 2190);
+assert.equal(h({ yil: 2, ay: 6 }).gun, 910);
+assert.deepEqual(h({ yil: 10, vitir: true, cuma: true }).sayi, { fajr: 3650, dhuhr: 3129, asr: 3650, maghrib: 3650, isha: 3650, witr: 3650 });
+assert.equal(h({ yil: 5, adet: 6 }).gun, 1825 - 360);
+assert.equal(h({ ay: 1, lohusa: 40 }).toplam, 0);
+assert.equal(h({ yil: 1, vitir: true, oran: { fajr: 1, dhuhr: 0, asr: 0.5, maghrib: 0, isha: 0 } }).toplam, 365 + 183);
+assert.equal(hesapla({ mod: 'yas', yas: 30, basYas: 15, kilinan: 5, oran: hepsi }).gun, 3650);
+assert.equal(hesapla({ mod: 'yas', yas: 30, basYas: 15, kilinan: 16, oran: hepsi }), null);
+assert.deepEqual(plan(1825, 5), { gun: 365, yil: 1, ay: 0 });
+assert.deepEqual(plan(18250, 10), { gun: 1825, yil: 5, ay: 0 });
+assert.deepEqual(plan(3, 5), { gun: 1, yil: 0, ay: 0 });
+console.log('Kaza hesabı testleri geçti.');
