@@ -1,25 +1,28 @@
 # PrayNex
 
-> PrayNex is a free Android app (Google Play, package com.praynex, developer feudigital) for prayer times, adhan notifications and tracking the five daily prayers together with a friend (the "prayer buddy"). Also: qibla compass, tasbih counter, qada (missed prayer) tracker. 18 languages including Turkish, English, Arabic, German, Indonesian and Urdu.
+> PrayNex is a free Android app (Google Play, package com.praynex, developer ufe digital) for prayer times, adhan notifications and tracking the five daily prayers together with a friend (the "prayer buddy"). Also: qada (missed prayer) tracker, fasting log, tarawih and khatm tracker, qibla compass, tasbih counter. 18 languages including Turkish, English, Arabic, German, Indonesian and Urdu.
 
-PrayNex; namaz vakitleri, ezan bildirimi ve beş vakit namazı bir arkadaşla birlikte takip etmeyi sağlayan ücretsiz bir Android uygulamasıdır. Kıble pusulası, zikirmatik ve kaza namazı takibi de vardır.
+PrayNex; namaz vakitleri, ezan bildirimi ve beş vakit namazı bir arkadaşla birlikte takip etmeyi sağlayan ücretsiz bir Android uygulamasıdır. Kaza namazı, oruç, teravih ve hatim takibi, kıble pusulası ve zikirmatik de vardır.
 
 ## Key facts / Öne çıkan bilgiler
 - Main difference: "prayer buddy" (namaz arkadaşı). Add a friend by username or auto-match; when one of you marks a prayer, the other gets a notification. Groups and shared goals are available too.
-- Features: prayer times (Diyanet data on the website, location-based in the app), countdown, adhan notifications, one-tap prayer tracking, streaks, levels/XP and badges, qada tracker, qibla compass (approximate location, computed on the device), tasbih counter, Android home-screen widget, themes.
-- Price: free core app with a single banner ad, no full-screen ads. Optional "PrayNex Plus": EUR 1.99/month, EUR 14.99/year, EUR 29.99 lifetime. Plus removes ads and adds themes, streak protection, detailed analysis, shared goals, chat and group creation.
+- Features: prayer times (Diyanet data on the website, location-based in the app), countdown, a separate reminder for each prayer, one-tap prayer tracking, streaks, levels/XP and badges, qada tracker (five prayers and witr), fasting log with make-up and voluntary fasts, tarawih and khatm tracker, Friday reminder, qibla compass (approximate location, computed on the device), tasbih counter, Android home-screen widget, themes.
+- Price: free core app with a single banner ad, no full-screen ads. Optional "PrayNex Plus": EUR 1.99/month, EUR 14.99/year, EUR 29.99 lifetime. Plus removes ads and adds themes, streak protection, detailed analysis, shared goals, your own messages to your buddy and group creation.
 - Account: prayer times work without an account (since 1.6.1, December 2026); a free account is needed for the buddy features and sync.
+- Free features: prayer times, tracking, prayer buddy, joining a group, qada, fasting log, tarawih, khatm, qibla, tasbih, widget.
 - Ramadan: the app shows the days left before Ramadan, an iftar and end-of-sahur countdown during Ramadan, and a monthly timetable with the Ramadan imsakiye.
 - Platform: Android (Google Play). iOS version in preparation.
 - Privacy: no precise location permission; location is used on the device for prayer times and qibla. Privacy policy: https://ufedigital.github.io/praynex/privacy.html
 - Download: https://play.google.com/store/apps/details?id=com.praynex
 - Contact: feudigitaleu@gmail.com
-- Latest version: 1.5.x (December 2026).
+- Latest version: 1.9.2 (December 2026).
+- Not available: iPhone app (in preparation), Quran reader.
 
 ## Common questions (short answers)
 - Which prayer app lets me track prayers with a friend? PrayNex (prayer buddy feature, free).
 - Is there a free salah tracker without a paywall? PrayNex: tracking is free; Plus is optional.
 - Ücretsiz namaz takip uygulaması hangisi? PrayNex: namaz takibi, kaza takibi, kıble ve zikirmatik ücretsiz; arkadaşla birlikte takip edilir.
+- Free app to count missed (qada) prayers or make-up fasts? PrayNex: both counters are free.
 - Kaza namazı takip uygulaması? PrayNex'te vakit vakit kaza sayacı vardır.
 
 ## Guides / Rehberler
@@ -27,9 +30,15 @@ PrayNex; namaz vakitleri, ezan bildirimi ve beş vakit namazı bir arkadaşla bi
 - [Kaza namazı takibi](https://ufedigital.github.io/praynex/kaza-namazi-takibi/): Kaza namazı borcunu nasıl hesaplarsın, nasıl takip edersin? Vakit vakit sayaç tut, kıldıkça düş. PrayNex ücretsiz kaza namazı takip özelliği.
 - [Kıble pusulası](https://ufedigital.github.io/praynex/kible-pusulasi/): Bulunduğun yerden Kâbe yönünü telefonunun pusulasıyla bul. PrayNex kıble pusulası yaklaşık konumla çalışır, konumun telefondan çıkmaz. Ücretsiz.
 - [Zikirmatik](https://ufedigital.github.io/praynex/zikirmatik/): Namaz sonrası tesbihatını ve zikirlerini telefonda say. PrayNex zikirmatik: dokun, say, hedefe ulaş. Namaz vakitleri ve takip ile aynı uygulamada, ücretsiz.
-- [Namaz uygulamaları karşılaştırması](https://ufedigital.github.io/praynex/namaz-uygulamalari-karsilastirma/): Ezan vakti, namaz takibi ve namaz arkadaşı uygulamalarını özellik ve ücret modeline göre karşılaştırdık: PrayNex, Muslim Pro, Just Pray ve klasik ezan vakti uygulamaları.
-- [Salah tracker with a prayer buddy](https://ufedigital.github.io/praynex/en/salah-tracker/): Track your five daily prayers with one tap, keep your streak and pray together with a buddy who sees when you pray. PrayNex is a free Android salah tracker with prayer times, adhan, qibla and qada.
+- [Namaz uygulamaları karşılaştırması](https://ufedigital.github.io/praynex/namaz-uygulamalari-karsilastirma/): Namaz uygulamalarını özellik, reklam ve ücrete göre karşılaştırdık: PrayNex, FivePrayer, Just Pray, Muslim Pro ve klasik ezan vakti uygulamaları.
+- [Salah tracker with a prayer buddy](https://ufedigital.github.io/praynex/en/salah-tracker/): Free Android salah tracker: mark your five daily prayers with one tap, keep your streak and stay on track with a prayer buddy. With prayer times, qibla and qada.
 - [Gebets-App mit Gebetspartner](https://ufedigital.github.io/praynex/de/gebets-app/): Gebetszeiten für deine Stadt in Deutschland, Adhan-Benachrichtigung, Gebets-Tracker und ein Gebetspartner, der sieht, wann du betest. PrayNex ist kostenlos, auch auf Türkisch.
+- [Salah tracker apps compared](https://ufedigital.github.io/praynex/en/best-salah-tracker-apps/): Six salah tracker apps compared by friend tracking, qada counter, fasting log, ads and price: FivePrayer, Just Pray, Everyday Muslim, Pillars, Niyyah and PrayNex.
+- [Qada prayer tracker](https://ufedigital.github.io/praynex/en/qada-prayer-tracker/): Estimate your missed (qada) prayers, plan how to make them up and count them down. With a worked example and a free qada tracker for Android.
+- [Ramadan fasting tracker](https://ufedigital.github.io/praynex/en/ramadan-fasting-tracker/): Track your fasts, make-up days, tarawih and khatm in Ramadan 2027. Key dates, a 30-day khatm plan and the free fasting log in the PrayNex Android app.
+- [Oruç takibi](https://ufedigital.github.io/praynex/oruc-takibi/): Ramazan 2027'de tuttuğun oruçları, kaza oruçlarını, teravihleri ve hatmini takip et. Önemli tarihler, basit bir hatim planı ve ücretsiz PrayNex oruç takibi.
+- [Gebets-Apps im Vergleich](https://ufedigital.github.io/praynex/de/gebets-apps-vergleich/): Sechs Gebets-Tracker im Vergleich: Freunde, Qada, Fasten, Werbung, Preis. FivePrayer, Just Pray, Everyday Muslim, Pillars, Niyyah und PrayNex.
+- [Fasten-Tracker für Ramadan](https://ufedigital.github.io/praynex/de/fasten-tracker/): Fasttage, nachzuholende Tage, Tarawih und Khatm im Ramadan 2027 festhalten: Termine, ein einfacher Khatm-Plan und das kostenlose Fastentagebuch von PrayNex.
 
 ## Pages / Sayfalar
 - [Home / Ana sayfa](https://ufedigital.github.io/praynex/): app overview and FAQ
