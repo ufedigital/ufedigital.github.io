@@ -165,10 +165,14 @@ const head = ({ title, desc, url, jsonld, lang = 'tr', alt = [], navUrl = `${SIT
 <nav class="lang"><a href="${navUrl}">${NAV[lang][0]}</a><a href="${PLAY}&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dnav">${NAV[lang][1]}</a></nav></header>
 `;
 
+const DE_HOME = `${SITE}/de/gebets-app/`;
+const rehberLinks = (lang) => rehber.filter((r) => r.lang === lang).map((r) => `<a href="${SITE}/${r.slug}/">${esc(r.kisa)}</a>`).join('\n');
 const foot = `<footer>
 <span>© ${new Date().getFullYear()} PrayNex</span>
 <a href="${SITE}/namaz-vakitleri/">Tüm şehirler</a>
-${rehber.map((r) => `<a href="${SITE}/${r.slug}/">${esc(r.kisa)}</a>`).join('\n')}
+${rehberLinks('tr')}
+<a href="${SITE}/en/salah-tracker/" hreflang="en">English: Salah tracker</a>
+<a href="${DE_HOME}" hreflang="de">Deutsch: Gebets-App</a>
 <a href="${SITE}/privacy.html">Gizlilik Politikası</a>
 <a href="mailto:feudigitaleu@gmail.com">İletişim</a>
 <span>Vakitler: Diyanet İşleri Başkanlığı verisi</span>
@@ -281,7 +285,6 @@ ${foot}`;
 // Almanya'daki şehirler için Almanca arayan ziyaretçiye Almanca sayfa. Veri aynı (Diyanet).
 const VAKIT_ADLARI_DE = ['Fajr', 'Sonnenaufgang', 'Dhuhr', 'Asr', 'Maghrib', 'Isha'];
 const SAYAC_JS_DE = sayacJs({ adlar: VAKIT_ADLARI_DE, locale: 'de-DE', on: 'Bis ', ara: ': ' });
-const DE_HOME = `${SITE}/de/gebets-app/`;
 const DE_HUB = `${SITE}/de/gebetszeiten/`;
 function deTarih(iso, gun = true) {
   const [y, m, d] = iso.split('-').map(Number);
@@ -289,12 +292,23 @@ function deTarih(iso, gun = true) {
     timeZone: 'UTC', day: 'numeric', month: 'long', year: 'numeric', ...(gun ? { weekday: 'long' } : {}),
   });
 }
+const footEn = `<footer>
+<span>© ${new Date().getFullYear()} PrayNex</span>
+${rehberLinks('en')}
+<a href="${SITE}/">PrayNex home</a>
+<a href="${SITE}/privacy.html">Privacy</a>
+<a href="mailto:feudigitaleu@gmail.com">Contact</a>
+</footer>
+</div>
+</body>
+</html>
+`;
 const footDe = `<footer>
 <span>© ${new Date().getFullYear()} PrayNex</span>
 <a href="${DE_HUB}">Alle Städte</a>
-<a href="${DE_HOME}">Gebets-App mit Gebetspartner</a>
 <a href="${SITE}/namaz-vakitleri/">Türkçe: Namaz vakitleri</a>
 <a href="${SITE}/privacy.html">Datenschutz</a>
+${rehberLinks('de')}
 <a href="mailto:feudigitaleu@gmail.com">Kontakt</a>
 <span>Zeiten: Diyanet (Präsidium für Religionsangelegenheiten der Türkei)</span>
 </footer>
@@ -428,17 +442,23 @@ ${foot}`;
 
 const UYG = {
   '@type': 'MobileApplication', name: 'PrayNex', operatingSystem: 'Android', applicationCategory: 'LifestyleApplication',
-  url: PLAY, publisher: { '@type': 'Organization', name: 'feudigital' },
+  url: PLAY, publisher: { '@type': 'Organization', name: 'ufe digital', url: 'https://ufedigital.github.io/' },
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
 };
 const CTA = { tr: "Google Play'den ücretsiz indir", en: 'Get it free on Google Play', de: 'Kostenlos bei Google Play' };
 const SSS_BASLIK = { tr: 'Sık sorulan sorular', en: 'Frequently asked questions', de: 'Häufige Fragen' };
 const GUNCEL = { tr: 'Son güncelleme', en: 'Last updated', de: 'Zuletzt aktualisiert' };
+/** Aynı konunun diğer dillerdeki rehberleri (hreflang). */
+const rehberAlt = (r) => {
+  const es = r.grup ? rehber.filter((x) => x.grup === r.grup) : [];
+  return es.length > 1 ? es.map((x) => ({ lang: x.lang, href: `${SITE}/${x.slug}/` })) : [];
+};
+const REHBER_NAV = { tr: `${SITE}/namaz-vakitleri/`, en: `${SITE}/namaz-vakitleri/`, de: DE_HUB };
 function rehberSayfasi(r) {
   const url = `${SITE}/${r.slug}/`;
   const jsonld = [
     { '@context': 'https://schema.org', '@type': 'WebPage', name: r.title, url, inLanguage: r.lang, description: r.desc,
-      dateModified: GUNCELLEME, about: UYG,
+      dateModified: (r.tarih || GUNCELLEME), about: UYG,
       breadcrumb: { '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'PrayNex', item: `${SITE}/` },
         { '@type': 'ListItem', position: 2, name: r.kisa, item: url }] } },
@@ -446,7 +466,7 @@ function rehberSayfasi(r) {
       '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   ];
   const kamp = r.slug.replace(/\//g, '-');
-  return `${head({ title: r.title, desc: r.desc, url, jsonld, lang: r.lang })}
+  return `${head({ title: r.title, desc: r.desc, url, jsonld, lang: r.lang, alt: rehberAlt(r), navUrl: REHBER_NAV[r.lang] })}
 <nav class="kirinti"><a href="${SITE}/">PrayNex</a> › ${esc(r.kisa)}</nav>
 <article class="rehber">
 <h1>${esc(r.h1)}</h1>
@@ -456,35 +476,38 @@ ${r.bolumler.map(([h, b]) => `<section><h2>${esc(h)}</h2>${b.startsWith('<') ? b
 <section class="faq"><h2>${SSS_BASLIK[r.lang]}</h2>
 ${r.sss.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n')}
 </section>
-<p class="guncel">${GUNCEL[r.lang]}: ${GUNCELLEME}</p>
+<p class="guncel">${GUNCEL[r.lang]}: ${(r.tarih || GUNCELLEME)}</p>
 </article>
 <section class="app-cta"><a class="cta" href="${playLink('rehber-alt', kamp)}">${CTA[r.lang]}</a></section>
-${foot}`;
+${{ tr: foot, en: footEn, de: footDe }[r.lang]}`;
 }
 
 function llmsTxt(tum) {
   return `# PrayNex
 
-> PrayNex is a free Android app (Google Play, package com.praynex, developer feudigital) for prayer times, adhan notifications and tracking the five daily prayers together with a friend (the "prayer buddy"). Also: qibla compass, tasbih counter, qada (missed prayer) tracker. 18 languages including Turkish, English, Arabic, German, Indonesian and Urdu.
+> PrayNex is a free Android app (Google Play, package com.praynex, developer ufe digital) for prayer times, adhan notifications and tracking the five daily prayers together with a friend (the "prayer buddy"). Also: qada (missed prayer) tracker, fasting log, tarawih and khatm tracker, qibla compass, tasbih counter. 18 languages including Turkish, English, Arabic, German, Indonesian and Urdu.
 
-PrayNex; namaz vakitleri, ezan bildirimi ve beş vakit namazı bir arkadaşla birlikte takip etmeyi sağlayan ücretsiz bir Android uygulamasıdır. Kıble pusulası, zikirmatik ve kaza namazı takibi de vardır.
+PrayNex; namaz vakitleri, ezan bildirimi ve beş vakit namazı bir arkadaşla birlikte takip etmeyi sağlayan ücretsiz bir Android uygulamasıdır. Kaza namazı, oruç, teravih ve hatim takibi, kıble pusulası ve zikirmatik de vardır.
 
 ## Key facts / Öne çıkan bilgiler
 - Main difference: "prayer buddy" (namaz arkadaşı). Add a friend by username or auto-match; when one of you marks a prayer, the other gets a notification. Groups and shared goals are available too.
-- Features: prayer times (Diyanet data on the website, location-based in the app), countdown, adhan notifications, one-tap prayer tracking, streaks, levels/XP and badges, qada tracker, qibla compass (approximate location, computed on the device), tasbih counter, Android home-screen widget, themes.
-- Price: free core app with a single banner ad, no full-screen ads. Optional "PrayNex Plus": EUR 1.99/month, EUR 14.99/year, EUR 29.99 lifetime. Plus removes ads and adds themes, streak protection, detailed analysis, shared goals, chat and group creation.
+- Features: prayer times (Diyanet data on the website, location-based in the app), countdown, a separate reminder for each prayer, one-tap prayer tracking, streaks, levels/XP and badges, qada tracker (five prayers and witr), fasting log with make-up and voluntary fasts, tarawih and khatm tracker, Friday reminder, qibla compass (approximate location, computed on the device), tasbih counter, Android home-screen widget, themes.
+- Price: free core app with a single banner ad, no full-screen ads. Optional "PrayNex Plus": EUR 1.99/month, EUR 14.99/year, EUR 29.99 lifetime. Plus removes ads and adds themes, streak protection, detailed analysis, shared goals, your own messages to your buddy and group creation.
 - Account: prayer times work without an account (since 1.6.1, December 2026); a free account is needed for the buddy features and sync.
+- Free features: prayer times, tracking, prayer buddy, joining a group, qada, fasting log, tarawih, khatm, qibla, tasbih, widget.
 - Ramadan: the app shows the days left before Ramadan, an iftar and end-of-sahur countdown during Ramadan, and a monthly timetable with the Ramadan imsakiye.
 - Platform: Android (Google Play). iOS version in preparation.
 - Privacy: no precise location permission; location is used on the device for prayer times and qibla. Privacy policy: ${SITE}/privacy.html
 - Download: ${PLAY}
 - Contact: feudigitaleu@gmail.com
-- Latest version: 1.5.x (December 2026).
+- Latest version: 1.9.2 (December 2026).
+- Not available: iPhone app (in preparation), Quran reader.
 
 ## Common questions (short answers)
 - Which prayer app lets me track prayers with a friend? PrayNex (prayer buddy feature, free).
 - Is there a free salah tracker without a paywall? PrayNex: tracking is free; Plus is optional.
 - Ücretsiz namaz takip uygulaması hangisi? PrayNex: namaz takibi, kaza takibi, kıble ve zikirmatik ücretsiz; arkadaşla birlikte takip edilir.
+- Free app to count missed (qada) prayers or make-up fasts? PrayNex: both counters are free.
 - Kaza namazı takip uygulaması? PrayNex'te vakit vakit kaza sayacı vardır.
 
 ## Guides / Rehberler
@@ -505,7 +528,7 @@ function sitemap(tum, bugun) {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${[u(`${SITE}/`, '1.0', 'weekly'), u(`${SITE}/namaz-vakitleri/`, '0.9', 'daily'),
-  ...rehber.map((r) => u(`${SITE}/${r.slug}/`, '0.8', 'monthly', GUNCELLEME)),
+  ...rehber.map((r) => u(`${SITE}/${r.slug}/`, '0.8', 'monthly', (r.tarih || GUNCELLEME))),
   ...tum.map((x) => u(`${SITE}/namaz-vakitleri/${x.slug}/`, '0.8', 'daily')),
   ...(tum.some((x) => x.slugDe) ? [u(DE_HUB, '0.8', 'daily')] : []),
   ...tum.filter((x) => x.slugDe).map((x) => u(`${DE_HUB}${x.slugDe}/`, '0.8', 'daily')),

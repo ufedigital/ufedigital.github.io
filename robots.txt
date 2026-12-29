@@ -5,3 +5,4 @@ Sitemap: https://ufedigital.github.io/praynex/sitemap.xml
 Sitemap: https://ufedigital.github.io/libreta/sitemap.xml
 Sitemap: https://ufedigital.github.io/kapori/sitemap.xml
 Sitemap: https://ufedigital.github.io/nobench-site/sitemap.xml
+Sitemap: https://ufedigital.github.io/calcubrick-site/sitemap.xml
